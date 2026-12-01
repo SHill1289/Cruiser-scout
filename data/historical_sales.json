@@ -1,6 +1,27 @@
 [
   {
     "source": "Bring a Trailer",
+    "source_listing_id": "2006-toyota-land-cruiser-115",
+    "listing_url": "https://bringatrailer.com/listing/2006-toyota-land-cruiser-115/",
+    "year": 2006,
+    "make": "Toyota",
+    "model": "Land Cruiser",
+    "sold_at": "2026-11-30",
+    "sale_price": 6800,
+    "mileage": 376000,
+    "mileage_is_approximate": true,
+    "city": "Albuquerque",
+    "state": "NM",
+    "postal_code": "87111",
+    "exterior_color": "Sonora Gold Pearl",
+    "interior_color": "Ivory Leather",
+    "vin": "JTEHT05J862099784",
+    "photo_url": "https://bringatrailer.com/wp-content/uploads/2026/10/2006_toyota_land-cruiser_IMG_8381-12b0c34365253a88c095c5824208f86b-scaled.jpg?w=1200",
+    "title_status": "clean title",
+    "currency": "USD"
+  },
+  {
+    "source": "Bring a Trailer",
     "source_listing_id": "2006-lexus-lx470-91",
     "listing_url": "https://bringatrailer.com/listing/2006-lexus-lx470-91/",
     "year": 2006,
