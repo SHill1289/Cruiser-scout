@@ -1,6 +1,6 @@
 {
   "source": "Collection watchdog",
   "status": "warning",
-  "checked_at": "2026-12-04T22:13:11.684569+00:00",
+  "checked_at": "2026-12-05T07:58:52.612416+00:00",
   "detail": "No extra collection needed; normal scheduled retries and backfills continue. autodev: warning; see its source report. Existing retry/quota rules remain in effect."
 }
