@@ -2,19 +2,19 @@
   {
     "source": "TrueCar",
     "status": "ok",
-    "detail": "58 of 58 nationwide Raptor listings below the source's $30,000 maximum checked. Dashboard applies a strict below-$30,000 asking-price rule, clean title and zero reported accidents.",
-    "checked_at": "2026-12-11T15:10:18+00:00"
+    "detail": "63 of 63 nationwide Raptor listings below the source's $30,000 maximum checked. Dashboard applies a strict below-$30,000 asking-price rule, clean title and zero reported accidents.",
+    "checked_at": "2026-12-12T09:37:18+00:00"
   },
   {
     "source": "CarGurus",
     "status": "manual_only",
     "detail": "Raptor collector not validated; checked manual imports supported.",
-    "checked_at": "2026-12-11T15:10:18+00:00"
+    "checked_at": "2026-12-12T09:37:18+00:00"
   },
   {
     "source": "CARFAX / Cars.com / Autotrader",
     "status": "manual_only",
     "detail": "No validated automatic Raptor collector; checked manual imports supported.",
-    "checked_at": "2026-12-11T15:10:18+00:00"
+    "checked_at": "2026-12-12T09:37:18+00:00"
   }
 ]
