@@ -1,6 +1,27 @@
 [
   {
     "source": "Bring a Trailer",
+    "source_listing_id": "2006-lexus-lx470-92",
+    "listing_url": "https://bringatrailer.com/listing/2006-lexus-lx470-92/",
+    "year": 2006,
+    "make": "Lexus",
+    "model": "LX470",
+    "sold_at": "2026-12-17",
+    "sale_price": 37250,
+    "mileage": 111000,
+    "mileage_is_approximate": true,
+    "city": "Roanoke",
+    "state": "TX",
+    "postal_code": "76262",
+    "exterior_color": "Cypress Pearl",
+    "interior_color": "",
+    "vin": "JTJHT00W964012418",
+    "photo_url": "https://bringatrailer.com/wp-content/uploads/2026/12/Lexus_LX470_-_17-780e56f07275b850073ade90209b9531.jpg?w=1200",
+    "title_status": "clean title",
+    "currency": "USD"
+  },
+  {
+    "source": "Bring a Trailer",
     "source_listing_id": "2006-toyota-land-cruiser-117",
     "listing_url": "https://bringatrailer.com/listing/2006-toyota-land-cruiser-117/",
     "year": 2006,
