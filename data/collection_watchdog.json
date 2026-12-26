@@ -1,6 +1,6 @@
 {
   "source": "Collection watchdog",
   "status": "warning",
-  "checked_at": "2026-12-26T19:07:18.503314+00:00",
+  "checked_at": "2026-12-26T21:59:27.653096+00:00",
   "detail": "No extra collection needed; normal scheduled retries and backfills continue. cargurus-2007: warning; see its source report. Existing retry/quota rules remain in effect. autodev: warning; see its source report. Existing retry/quota rules remain in effect."
 }
