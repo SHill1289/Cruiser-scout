@@ -1,6 +1,27 @@
 [
   {
     "source": "Bring a Trailer",
+    "source_listing_id": "2007-toyota-land-cruiser-54",
+    "listing_url": "https://bringatrailer.com/listing/2007-toyota-land-cruiser-54/",
+    "year": 2007,
+    "make": "Toyota",
+    "model": "Land Cruiser",
+    "sold_at": "2026-12-28",
+    "sale_price": 23500,
+    "mileage": 129000,
+    "mileage_is_approximate": true,
+    "city": "Irvine",
+    "state": "CA",
+    "postal_code": "92602",
+    "exterior_color": "Black",
+    "interior_color": "Ivory Leather",
+    "vin": "JTEHT05J672109214",
+    "photo_url": "https://bringatrailer.com/wp-content/uploads/2026/09/IMG_8112-scaled-2a970f7e019f76cc791e988a442dec22.jpg?w=1200",
+    "title_status": "clean title",
+    "currency": "USD"
+  },
+  {
+    "source": "Bring a Trailer",
     "source_listing_id": "2006-lexus-lx470-93",
     "listing_url": "https://bringatrailer.com/listing/2006-lexus-lx470-93/",
     "year": 2006,
