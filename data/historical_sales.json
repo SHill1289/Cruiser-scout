@@ -1,6 +1,27 @@
 [
   {
     "source": "Bring a Trailer",
+    "source_listing_id": "2006-toyota-land-cruiser-120",
+    "listing_url": "https://bringatrailer.com/listing/2006-toyota-land-cruiser-120/",
+    "year": 2006,
+    "make": "Toyota",
+    "model": "Land Cruiser",
+    "sold_at": "2026-12-30",
+    "sale_price": 9200,
+    "mileage": 207000,
+    "mileage_is_approximate": true,
+    "city": "Staten Island",
+    "state": "NY",
+    "postal_code": "10302",
+    "exterior_color": "Black Garnet Pearl",
+    "interior_color": "Ivory Leather",
+    "vin": "JTEHT05J862082287",
+    "photo_url": "https://bringatrailer.com/wp-content/uploads/2026/12/IMG_9246-scaled-a6c2c3e238311cec637954b0b0a011dc.jpg?w=1200",
+    "title_status": "clean title",
+    "currency": "USD"
+  },
+  {
+    "source": "Bring a Trailer",
     "source_listing_id": "2007-toyota-land-cruiser-54",
     "listing_url": "https://bringatrailer.com/listing/2007-toyota-land-cruiser-54/",
     "year": 2007,
